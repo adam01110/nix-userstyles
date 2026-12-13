@@ -1,0 +1,52 @@
+[shorturls]
+tangled = "git+https://tangled.org/{path}"
+
+[all_follow]
+nixpkgs = "nixpkgs"
+nixpkgs-lib = "nixpkgs"
+
+[omit_inputs]
+names = []
+
+[tack]
+recomposable = true
+
+[groups.core]
+
+[groups.themes]
+fetch_mode = "build"
+
+[inputs.catppuccin-userstyles]
+url = "github:catppuccin/userstyles"
+type = "fetch"
+group = "themes"
+
+[inputs.discord-userstyle]
+url = "github:catppuccin/discord"
+type = "fetch"
+group = "themes"
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+group = "core"
+
+[inputs.import-tree]
+url = "github:vic/import-tree"
+group = "core"
+
+[inputs.nix-colors]
+url = "github:misterio77/nix-colors"
+group = "core"
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+group = "core"
+
+[inputs.tangled-catppuccin]
+url = "tangled:did:plc:y77gjqopzj4i6l4y7woi6d22"
+type = "fetch"
+group = "themes"
+
+[inputs.treefmt-nix]
+url = "github:numtide/treefmt-nix"
+group = "dev"

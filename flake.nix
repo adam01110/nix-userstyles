@@ -2,52 +2,41 @@
   description = "Small flake library for generating Firefox userstyles from the upstream Catppuccin themes, then remapping them to any Base16-compatible palette.";
 
   inputs = {
+    empty = {
+      url = "file:///dev/null";
+      flake = false;
+    };
     # keep-sorted start block=yes newline_separated=yes
-    catppuccin-userstyles = {
-      url = "github:catppuccin/userstyles";
-      flake = false;
-    };
+    catppuccin-userstyles.follows = "empty";
 
-    discord-userstyle = {
-      url = "github:catppuccin/discord";
-      flake = false;
-    };
+    discord-userstyle.follows = "empty";
 
-    flake-parts = {
-      url = "github:hercules-ci/flake-parts";
-      inputs.nixpkgs-lib.follows = "nixpkgs";
-    };
+    flake-parts.follows = "empty";
 
-    import-tree.url = "github:vic/import-tree";
+    import-tree.follows = "empty";
 
-    nix-colors = {
-      url = "github:misterio77/nix-colors";
-      inputs.nixpkgs-lib.follows = "nixpkgs";
-    };
+    nix-colors.follows = "empty";
 
-    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    nixpkgs.follows = "empty";
 
-    tangled-catppuccin = {
-      url = "git+https://tangled.org/did:plc:y77gjqopzj4i6l4y7woi6d22";
-      flake = false;
-    };
+    tangled-catppuccin.follows = "empty";
 
-    treefmt-nix = {
-      url = "github:numtide/treefmt-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    treefmt-nix.follows = "empty";
     # keep-sorted end
   };
 
-  outputs = inputs @ {
-    # keep-sorted start
-    flake-parts,
-    import-tree,
-    # keep-sorted end
-    ...
-  }:
-    flake-parts.lib.mkFlake {inherit inputs;} {
+  outputs = {self, ...} @ args: let
+    inputs =
+      (import ./.tack {
+        overrides = args.tackOverrides or {};
+        flakeInputs = args;
+      })
+      // {
+        self = self // {inherit inputs;};
+      };
+  in
+    inputs.flake-parts.lib.mkFlake {inherit inputs;} {
       systems = inputs.nixpkgs.lib.systems.flakeExposed;
-      imports = [(import-tree ./modules)];
+      imports = [(inputs.import-tree ./modules)];
     };
 }
