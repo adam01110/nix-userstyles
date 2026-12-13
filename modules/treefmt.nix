@@ -3,8 +3,7 @@
 
   perSystem = _: {
     treefmt = {
-      # Tack owns its generated resolver and lock file.
-      settings.global.excludes = [".envrc" ".tack/default.nix" ".tack/pins.lock.json"];
+      settings.global.excludes = [".envrc" ".tack/*"];
 
       programs = {
         # keep-sorted start
