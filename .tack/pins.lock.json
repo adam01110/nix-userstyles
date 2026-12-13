@@ -73,9 +73,9 @@
     "type": "git",
     "url": "https://tangled.org/did:plc:y77gjqopzj4i6l4y7woi6d22",
     "ref": "HEAD",
-    "rev": "a0b3c64a82a0c93dc7239dfc1ffdbe31f246e989",
-    "narHash": "sha256-q8bsOBqsks7s1ABUPRrLTMKdBJjjrdNMkI0xVsMNeDs=",
-    "lastModified": 1797199950
+    "rev": "07111832900a884b906bd06eae0ef662c80dd85d",
+    "narHash": "sha256-PJesHycOT9rF+4OYBurI26a2xMhfuEGouFv7yJFk6yg=",
+    "lastModified": 1797200839
   },
   "treefmt-nix": {
     "type": "github",
