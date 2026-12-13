@@ -3,7 +3,7 @@
     "catppuccin-userstyles": "github:catppuccin/userstyles",
     "discord-userstyle": "github:catppuccin/discord",
     "flake-parts": "github:hercules-ci/flake-parts",
-    "import-tree": "github:vic/import-tree",
+    "import-tree": "github:denful/import-tree",
     "nix-colors": "github:misterio77/nix-colors",
     "nixpkgs": "github:NixOS/nixpkgs/nixpkgs-unstable",
     "tangled-catppuccin": "git+https://tangled.org/did:plc:y77gjqopzj4i6l4y7woi6d22",
@@ -46,7 +46,7 @@
   },
   "import-tree": {
     "type": "github",
-    "owner": "vic",
+    "owner": "denful",
     "repo": "import-tree",
     "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
     "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
@@ -75,9 +75,9 @@
     "type": "git",
     "url": "https://tangled.org/did:plc:y77gjqopzj4i6l4y7woi6d22",
     "ref": "HEAD",
-    "rev": "5eac254cbac4ff82c5c171b953b968cdab0a1c40",
-    "narHash": "sha256-f06xiurCSzc2kT5cAlGCawjil2ZQ6GyZ8sNgSri30sM=",
-    "lastModified": 1797197673
+    "rev": "a0b3c64a82a0c93dc7239dfc1ffdbe31f246e989",
+    "narHash": "sha256-q8bsOBqsks7s1ABUPRrLTMKdBJjjrdNMkI0xVsMNeDs=",
+    "lastModified": 1797199950
   },
   "treefmt-nix": {
     "type": "github",
