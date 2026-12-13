@@ -39,7 +39,7 @@ url = "github:misterio77/nix-colors"
 group = "core"
 
 [inputs.nixpkgs]
-url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst"
 group = "core"
 
 [inputs.tangled-catppuccin]
