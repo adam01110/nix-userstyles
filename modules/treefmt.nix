@@ -15,8 +15,11 @@
 
         biome.enable = true;
 
-        # keep-sorted start
-        yamlfmt.enable = true;
+        # keep-sorted start block=yes
+        yamlfmt = {
+          enable = true;
+          settings.formatter.include_document_start = true;
+        };
         yamllint.enable = true;
         # keep-sorted end
 
