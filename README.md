@@ -194,7 +194,7 @@ Base16 colors, and default, extended, and replaced document selectors across
 three builds. These checks do not verify appearance in a browser.
 
 Build logic is in `lib/`, with palette mapping and selector handling under
-`lib/mkUserStyles/`. Flake exports, checks, and formatting are in `modules/`.
+`lib/mkUserStyles/`. Flake exports, checks, and formatting are in `nix/modules/`.
 
 ## Credits
 

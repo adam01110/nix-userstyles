@@ -3,6 +3,7 @@
 
   perSystem = _: {
     treefmt = {
+      projectRootFile = "flake.nix";
       settings.global.excludes = [".envrc" ".tack/*"];
 
       programs = {

@@ -37,6 +37,6 @@
   in
     inputs.flake-parts.lib.mkFlake {inherit inputs;} {
       systems = inputs.nixpkgs.lib.systems.flakeExposed;
-      imports = [(inputs.import-tree ./modules)];
+      imports = [(inputs.import-tree ./nix/modules)];
     };
 }

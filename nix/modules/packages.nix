@@ -1,10 +1,10 @@
 {inputs, ...}: let
-  testUserStyles = import ../lib/testUserStyles.nix;
+  testUserStyles = import ../../lib/testUserStyles.nix;
 
   mkPkgs = system: import inputs.nixpkgs {inherit system;};
 
   mkUserStylesFor = pkgs:
-    import ../lib/mkUserStyles.nix {
+    import ../../lib/mkUserStyles.nix {
       inherit pkgs;
       inherit (pkgs) lib;
       inherit
@@ -18,7 +18,7 @@
     };
 
   withExtraCssFor = pkgs:
-    import ../lib/withExtraCss.nix {
+    import ../../lib/withExtraCss.nix {
       inherit pkgs;
       inherit (pkgs) lib;
     };

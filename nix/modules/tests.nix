@@ -1,5 +1,5 @@
 {inputs, ...}: let
-  testUserStyles = import ../lib/testUserStyles.nix;
+  testUserStyles = import ../../lib/testUserStyles.nix;
 in {
   perSystem = {
     # keep-sorted start
@@ -16,7 +16,7 @@ in {
     packages.test = testPackage;
     # keep-sorted end
 
-    checks.tangled = import ../tests/tangled.nix {
+    checks.tangled = import ../../tests/tangled.nix {
       inherit
         # keep-sorted start
         inputs
